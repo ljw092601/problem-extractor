@@ -1,0 +1,13 @@
+{
+  "source": "text",
+  "pages": [[12, 67], [74, 149], [158, 215]],
+  "label_regex": "^\\d{2}-(\\d{2,3})$",
+  "text_size": [14.5, 16],
+  "drop_outliers": false,
+  "body": [45, 798],
+  "columns":      [{"x": [78, 322], "label_x": [89, 102]}, {"x": [338, 584], "label_x": [350, 363]}],
+  "columns_even": [{"x": [55, 299], "label_x": [66, 80]},  {"x": [315, 561], "label_x": [327, 341]}],
+  "top_pad": 6,
+  "bot_pad": 6,
+  "gap_stop": 45
+}

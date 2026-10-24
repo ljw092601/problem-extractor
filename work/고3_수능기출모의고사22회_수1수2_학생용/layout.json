@@ -1,0 +1,13 @@
+{
+  "source": "ocr",
+  "pages": [[7, 22], [25, 168]],
+  "label_regex": "^(0[1-9]|1\\d|2[0-2])$",
+  "label_min_h": 11,
+  "drop_outliers": false,
+  "body": [85, 740],
+  "columns":      [{"x": [48, 296], "label_x": [51, 64]}, {"x": [304, 555], "label_x": [307, 320]}],
+  "columns_even": [{"x": [43, 292], "label_x": [46, 59]}, {"x": [299, 550], "label_x": [303, 311]}],
+  "top_pad": 6,
+  "bot_pad": 10,
+  "gap_stop": 50
+}

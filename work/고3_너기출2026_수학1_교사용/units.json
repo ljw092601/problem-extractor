@@ -1,0 +1,9 @@
+[
+  {"id": "u1", "title": "A1 지수와 로그 (유형01~06)", "group": "A. 지수함수와 로그함수", "start": {"page": 16, "column": "L", "y": 0}},
+  {"id": "u2", "title": "A2 지수함수와 로그함수 (유형07~15)", "group": "A. 지수함수와 로그함수", "start": {"page": 37, "column": "R", "y": 60}},
+  {"id": "u3", "title": "B1 삼각함수 (유형01~06)", "group": "B. 삼각함수", "start": {"page": 92, "column": "L", "y": 0}},
+  {"id": "u4", "title": "B2 사인법칙과 코사인법칙 (유형07~09)", "group": "B. 삼각함수", "start": {"page": 123, "column": "L", "y": 0}},
+  {"id": "u5", "title": "C1 등차수열과 등비수열 (유형01~05)", "group": "C. 수열", "start": {"page": 146, "column": "L", "y": 0}},
+  {"id": "u6", "title": "C2 수열의 합 (유형06~07)", "group": "C. 수열", "start": {"page": 167, "column": "L", "y": 0}},
+  {"id": "u7", "title": "C3 수학적 귀납법 (유형08~10)", "group": "C. 수열", "start": {"page": 189, "column": "R", "y": 60}}
+]

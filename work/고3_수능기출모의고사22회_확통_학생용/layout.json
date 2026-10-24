@@ -1,0 +1,14 @@
+{
+  "source": "ocr",
+  "pages": [[7, 78], [81, 128]],
+  "label_regex": "^(0[1-9]|[12]\\d|30)(?!\\d)",
+  "label_min_h": 12.5,
+  "body": [86, 745],
+  "columns":      [{"x": [50, 294], "label_x": [52, 62]}, {"x": [305, 552], "label_x": [309, 319]}],
+  "columns_even": [{"x": [45, 291], "label_x": [47, 57]}, {"x": [301, 543], "label_x": [304, 314]}],
+  "top_pad": 4,
+  "bot_pad": 10,
+  "gap_stop": 50,
+  "drop_outliers": false,
+  "group_regex": "^NO_GROUP_HEADERS$"
+}
