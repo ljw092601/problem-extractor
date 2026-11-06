@@ -1,0 +1,54 @@
+{
+  "source": "ocr",
+  "pages": [
+    [
+      1,
+      7
+    ]
+  ],
+  "label_regex": "^(\\d{1,2})\\.?$",
+  "body": [
+    48,
+    800
+  ],
+  "columns": [
+    {
+      "x": [
+        26,
+        294
+      ],
+      "label_x": [
+        33,
+        40
+      ]
+    },
+    {
+      "x": [
+        301,
+        571
+      ],
+      "label_x": [
+        308,
+        316
+      ]
+    }
+  ],
+  "top_pad": 5,
+  "bot_pad": 6,
+  "gap_stop": 45,
+  "rescue": false,
+  "manual_labels": [
+    {
+      "page": 1,
+      "col": 0,
+      "y": 55,
+      "num": 9
+    },
+    {
+      "page": 1,
+      "col": 1,
+      "y": 55,
+      "num": 10
+    }
+  ]
+}
