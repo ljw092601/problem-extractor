@@ -1,0 +1,10 @@
+{
+ "source": "text",
+ "pages": [
+  [
+   2,
+   199
+  ]
+ ],
+ "note": "extract 로 만든 것이 아님. gen_problems.py 가 글자층의 [문제]~[정답/모범답안] 사이를 잘라 problems.json 생성 (1단, x 22~580, body 20~805)"
+}

@@ -1,0 +1,38 @@
+{
+ "source": "text",
+ "label_regex": "^(\\d{2})(?:\\s|$)",
+ "text_size": [
+  9.8,
+  10.2
+ ],
+ "body": [
+  45,
+  768
+ ],
+ "columns": [
+  {
+   "x": [
+    20,
+    293
+   ],
+   "label_x": [
+    24,
+    34
+   ]
+  },
+  {
+   "x": [
+    298,
+    578
+   ],
+   "label_x": [
+    303,
+    315
+   ]
+  }
+ ],
+ "top_pad": 6,
+ "bot_pad": 6,
+ "gap_stop": 300,
+ "drop_outliers": false
+}

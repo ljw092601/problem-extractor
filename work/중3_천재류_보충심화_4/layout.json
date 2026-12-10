@@ -1,0 +1,17 @@
+{
+  "source": "text",
+  "pages": [[1, 1]],
+  "label_regex": "^([1-9])$",
+  "text_size": [10, 11],
+  "body": [95, 555],
+  "columns": [
+    {"x": [22, 207], "label_x": [34, 41]},
+    {"x": [214, 420], "label_x": [224, 231]},
+    {"x": [445, 628], "label_x": [455, 462]},
+    {"x": [636, 832], "label_x": [645, 652]}
+  ],
+  "top_pad": 6,
+  "bot_pad": 10,
+  "gap_stop": 40,
+  "drop_outliers": false
+}

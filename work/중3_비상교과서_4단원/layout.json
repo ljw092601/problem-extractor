@@ -1,0 +1,456 @@
+{
+ "note": "여러 부분 layout 으로 따로 extract 한 뒤 쪽 순서로 합침, 일부 아랫끝은 fix_bottom 으로 직접 지정 (NOTES.md 참고)",
+ "parts": {
+  "concept": {
+   "source": "text",
+   "label_regex": "^(\\d{1,2})$",
+   "groups": false,
+   "drop_outliers": false,
+   "pages": [
+    [
+     7,
+     7
+    ],
+    [
+     9,
+     9
+    ],
+    [
+     11,
+     11
+    ],
+    [
+     12,
+     12
+    ],
+    [
+     13,
+     13
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     15,
+     15
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     19,
+     19
+    ]
+   ],
+   "label_x_note": "번호는 이미지 뱃지 → manual_labels",
+   "body": [
+    60,
+    782
+   ],
+   "columns": [
+    {
+     "x": [
+      52,
+      552
+     ],
+     "label_x": [
+      0,
+      1
+     ]
+    }
+   ],
+   "manual_labels": [
+    {
+     "page": 7,
+     "col": 0,
+     "y": 289.8,
+     "num": 1
+    },
+    {
+     "page": 7,
+     "col": 0,
+     "y": 634.8,
+     "num": 2
+    },
+    {
+     "page": 9,
+     "col": 0,
+     "y": 596.9,
+     "num": 3
+    },
+    {
+     "page": 11,
+     "col": 0,
+     "y": 590.2,
+     "num": 4
+    },
+    {
+     "page": 12,
+     "col": 0,
+     "y": 710.9,
+     "num": 5
+    },
+    {
+     "page": 13,
+     "col": 0,
+     "y": 498.8,
+     "num": 6
+    },
+    {
+     "page": 14,
+     "col": 0,
+     "y": 644.5,
+     "num": 1
+    },
+    {
+     "page": 15,
+     "col": 0,
+     "y": 455.9,
+     "num": 2
+    },
+    {
+     "page": 15,
+     "col": 0,
+     "y": 587.6,
+     "num": 3
+    },
+    {
+     "page": 16,
+     "col": 0,
+     "y": 490.3,
+     "num": 4
+    },
+    {
+     "page": 19,
+     "col": 0,
+     "y": 94.2,
+     "num": 5
+    },
+    {
+     "page": 19,
+     "col": 0,
+     "y": 257.4,
+     "num": 6
+    }
+   ],
+   "top_pad": 3,
+   "bot_pad": 6,
+   "gap_stop": 40,
+   "ocr_dpi": [
+    150,
+    200
+   ]
+  },
+  "prep": {
+   "source": "text",
+   "label_regex": "^(\\d{1,2})$",
+   "groups": false,
+   "drop_outliers": false,
+   "pages": [
+    [
+     2,
+     2
+    ]
+   ],
+   "text_size": [
+    14.5,
+    15.5
+   ],
+   "body": [
+    330,
+    700
+   ],
+   "columns": [
+    {
+     "x": [
+      215,
+      562
+     ],
+     "label_x": [
+      220,
+      245
+     ]
+    }
+   ],
+   "top_pad": 6,
+   "bot_pad": 6,
+   "gap_stop": 30,
+   "ocr_dpi": [
+    150,
+    200
+   ]
+  },
+  "reviewA": {
+   "source": "text",
+   "label_regex": "^(\\d{1,2})$",
+   "groups": false,
+   "drop_outliers": false,
+   "pages": [
+    [
+     20,
+     20
+    ],
+    [
+     21,
+     21
+    ],
+    [
+     29,
+     29
+    ]
+   ],
+   "text_size": [
+    15.5,
+    16.5
+   ],
+   "body": [
+    75,
+    792
+   ],
+   "columns": [
+    {
+     "x": [
+      50,
+      302
+     ],
+     "label_x": [
+      55,
+      70
+     ]
+    },
+    {
+     "x": [
+      318,
+      582
+     ],
+     "label_x": [
+      322,
+      337
+     ]
+    }
+   ],
+   "top_pad": 15,
+   "bot_pad": 12,
+   "gap_stop": 40,
+   "ocr_dpi": [
+    150,
+    200
+   ]
+  },
+  "reviewB": {
+   "source": "text",
+   "label_regex": "^(\\d{1,2})$",
+   "groups": false,
+   "drop_outliers": false,
+   "pages": [
+    [
+     23,
+     23
+    ]
+   ],
+   "text_size": [
+    15.5,
+    16.5
+   ],
+   "body": [
+    75,
+    792
+   ],
+   "columns": [
+    {
+     "x": [
+      48,
+      311
+     ],
+     "label_x": [
+      54,
+      68
+     ]
+    },
+    {
+     "x": [
+      316,
+      566
+     ],
+     "label_x": [
+      320,
+      334
+     ]
+    }
+   ],
+   "top_pad": 15,
+   "bot_pad": 12,
+   "gap_stop": 40,
+   "ocr_dpi": [
+    150,
+    200
+   ]
+  },
+  "reviewC": {
+   "source": "text",
+   "label_regex": "^(\\d{1,2})$",
+   "groups": false,
+   "drop_outliers": false,
+   "pages": [
+    [
+     24,
+     24
+    ]
+   ],
+   "text_size": [
+    15.5,
+    16.5
+   ],
+   "body": [
+    75,
+    792
+   ],
+   "columns": [
+    {
+     "x": [
+      34,
+      297
+     ],
+     "label_x": [
+      38,
+      52
+     ]
+    },
+    {
+     "x": [
+      301,
+      567
+     ],
+     "label_x": [
+      306,
+      320
+     ]
+    }
+   ],
+   "top_pad": 15,
+   "bot_pad": 12,
+   "gap_stop": 40,
+   "ocr_dpi": [
+    150,
+    200
+   ]
+  },
+  "reviewD": {
+   "source": "text",
+   "label_regex": "^(\\d{1,2})$",
+   "groups": false,
+   "drop_outliers": false,
+   "pages": [
+    [
+     25,
+     25
+    ]
+   ],
+   "text_size": [
+    15.5,
+    16.5
+   ],
+   "body": [
+    75,
+    792
+   ],
+   "columns": [
+    {
+     "x": [
+      28,
+      294
+     ],
+     "label_x": [
+      32,
+      46
+     ]
+    },
+    {
+     "x": [
+      299,
+      560
+     ],
+     "label_x": [
+      300,
+      312
+     ]
+    }
+   ],
+   "top_pad": 15,
+   "bot_pad": 12,
+   "gap_stop": 40,
+   "ocr_dpi": [
+    150,
+    200
+   ]
+  },
+  "reviewE": {
+   "source": "text",
+   "label_regex": "^(\\d{1,2})$",
+   "groups": false,
+   "drop_outliers": false,
+   "pages": [
+    [
+     30,
+     30
+    ]
+   ],
+   "text_size": [
+    15.5,
+    16.5
+   ],
+   "body": [
+    75,
+    792
+   ],
+   "columns": [
+    {
+     "x": [
+      22,
+      280
+     ],
+     "label_x": [
+      26,
+      40
+     ]
+    },
+    {
+     "x": [
+      285,
+      548
+     ],
+     "label_x": [
+      288,
+      300
+     ]
+    }
+   ],
+   "top_pad": 15,
+   "bot_pad": 12,
+   "gap_stop": 40,
+   "ocr_dpi": [
+    150,
+    200
+   ]
+  }
+ },
+ "fix_bottom": [
+  {
+   "page": 2,
+   "num": 3,
+   "y1": 666
+  },
+  {
+   "page": 16,
+   "num": 4,
+   "y1": 758
+  },
+  {
+   "page": 21,
+   "num": 10,
+   "y1": 752
+  }
+ ]
+}

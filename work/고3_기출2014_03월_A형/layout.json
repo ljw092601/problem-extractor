@@ -1,0 +1,45 @@
+{
+  "source": "text",
+  "pages": [
+    [
+      1,
+      10
+    ]
+  ],
+  "label_regex": "^(\\d{1,2})\\.$",
+  "text_size": [
+    13.5,
+    14.5
+  ],
+  "body": [
+    126,
+    1076
+  ],
+  "columns": [
+    {
+      "x": [
+        80,
+        417
+      ],
+      "label_x": [
+        80,
+        93
+      ]
+    },
+    {
+      "x": [
+        425,
+        766
+      ],
+      "label_x": [
+        427,
+        440
+      ]
+    }
+  ],
+  "top_pad": 6,
+  "bot_pad": 6,
+  "gap_stop": 60,
+  "drop_outliers": false,
+  "group_gap_stop": 300
+}

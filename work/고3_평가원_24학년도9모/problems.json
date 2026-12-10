@@ -1,0 +1,187 @@
+{
+ "pdf": "24학년도 9모.pdf",
+ "problems": [
+  {
+   "num": 9,
+   "label": "9*",
+   "page": 1,
+   "pdf_page": 0,
+   "column": "L",
+   "bbox": [
+    25,
+    47,
+    293,
+    172
+   ]
+  },
+  {
+   "num": 10,
+   "label": "10*",
+   "page": 1,
+   "pdf_page": 0,
+   "column": "R",
+   "bbox": [
+    301,
+    45.4,
+    575,
+    140
+   ]
+  },
+  {
+   "num": 11,
+   "label": "11*",
+   "page": 2,
+   "pdf_page": 1,
+   "column": "L",
+   "bbox": [
+    25,
+    30,
+    293,
+    172
+   ]
+  },
+  {
+   "num": 12,
+   "label": "12*",
+   "page": 2,
+   "pdf_page": 1,
+   "column": "R",
+   "bbox": [
+    301,
+    29.5,
+    575,
+    188
+   ]
+  },
+  {
+   "num": 13,
+   "label": "13*",
+   "page": 3,
+   "pdf_page": 2,
+   "column": "L",
+   "bbox": [
+    25,
+    48.2,
+    293,
+    253
+   ]
+  },
+  {
+   "num": 14,
+   "label": "14*",
+   "page": 3,
+   "pdf_page": 2,
+   "column": "R",
+   "bbox": [
+    301,
+    49.4,
+    575,
+    233
+   ]
+  },
+  {
+   "num": 15,
+   "label": "15*",
+   "page": 4,
+   "pdf_page": 3,
+   "column": "L",
+   "bbox": [
+    25,
+    42.2,
+    293,
+    200
+   ]
+  },
+  {
+   "num": 20,
+   "label": "20*",
+   "page": 4,
+   "pdf_page": 3,
+   "column": "R",
+   "bbox": [
+    301,
+    42.0,
+    575,
+    532
+   ]
+  },
+  {
+   "num": 21,
+   "label": "21*",
+   "page": 5,
+   "pdf_page": 4,
+   "column": "L",
+   "bbox": [
+    25,
+    55.4,
+    293,
+    122
+   ]
+  },
+  {
+   "num": 22,
+   "label": "22*",
+   "page": 5,
+   "pdf_page": 4,
+   "column": "R",
+   "bbox": [
+    301,
+    57,
+    575,
+    216
+   ]
+  },
+  {
+   "num": 27,
+   "label": "27*",
+   "page": 6,
+   "pdf_page": 5,
+   "column": "L",
+   "bbox": [
+    25,
+    31.4,
+    293,
+    178
+   ]
+  },
+  {
+   "num": 28,
+   "label": "28*",
+   "page": 6,
+   "pdf_page": 5,
+   "column": "R",
+   "bbox": [
+    301,
+    33.4,
+    575,
+    410
+   ]
+  },
+  {
+   "num": 29,
+   "label": "29*",
+   "page": 7,
+   "pdf_page": 6,
+   "column": "L",
+   "bbox": [
+    25,
+    53.8,
+    293,
+    283
+   ]
+  },
+  {
+   "num": 30,
+   "label": "30*",
+   "page": 7,
+   "pdf_page": 6,
+   "column": "R",
+   "bbox": [
+    301,
+    56,
+    575,
+    147
+   ]
+  }
+ ]
+}

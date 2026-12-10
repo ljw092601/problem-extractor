@@ -1,0 +1,12 @@
+[
+  {"id": "u1", "group": "Ⅰ. 도형의 방정식", "title": "1. 선분의 내분과 직선", "start": {"page": 1, "column": "L", "y": 85}},
+  {"id": "u2", "group": "Ⅰ. 도형의 방정식", "title": "2. 원의 방정식", "start": {"page": 12, "column": "L", "y": 85}},
+  {"id": "u3", "group": "Ⅰ. 도형의 방정식", "title": "3. 도형의 이동", "start": {"page": 21, "column": "L", "y": 165}},
+  {"id": "u4", "group": "Ⅰ. 도형의 방정식", "title": "Ⅰ 대단원 학습 평가", "start": {"page": 29, "column": "L", "y": 85}},
+  {"id": "u5", "group": "Ⅱ. 집합과 명제", "title": "1. 집합", "start": {"page": 38, "column": "L", "y": 85}},
+  {"id": "u6", "group": "Ⅱ. 집합과 명제", "title": "2. 명제", "start": {"page": 49, "column": "L", "y": 85}},
+  {"id": "u7", "group": "Ⅱ. 집합과 명제", "title": "Ⅱ 대단원 학습 평가", "start": {"page": 60, "column": "L", "y": 85}},
+  {"id": "u8", "group": "Ⅲ. 함수와 그래프", "title": "1. 함수", "start": {"page": 69, "column": "L", "y": 85}},
+  {"id": "u9", "group": "Ⅲ. 함수와 그래프", "title": "2. 유리함수와 무리함수", "start": {"page": 80, "column": "L", "y": 85}},
+  {"id": "u10", "group": "Ⅲ. 함수와 그래프", "title": "Ⅲ 대단원 학습 평가", "start": {"page": 90, "column": "L", "y": 85}}
+]

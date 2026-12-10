@@ -1,0 +1,7 @@
+{
+  "_note": "이 교재는 problems.json 을 extract 가 아니라 gen_problems.py 로 만들었다 (NOTES.md 참고). 이 layout 으로 extract 하지 말 것.",
+  "source": "text",
+  "pages": [[2, 475]],
+  "body": [20, 825],
+  "columns": [{"x": [22, 575], "label_x": [22, 60]}]
+}

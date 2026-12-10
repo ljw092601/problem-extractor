@@ -1,0 +1,398 @@
+{
+ "pdf": "2015년 03월 고3 수학B형 문제 및 해설.pdf",
+ "problems": [
+  {
+   "num": 1,
+   "label": "1.",
+   "page": 1,
+   "pdf_page": 0,
+   "column": "L",
+   "bbox": [
+    62,
+    258.3,
+    417,
+    324.6
+   ]
+  },
+  {
+   "num": 2,
+   "label": "2.",
+   "page": 1,
+   "pdf_page": 0,
+   "column": "L",
+   "bbox": [
+    62,
+    649.2,
+    417,
+    725.0
+   ]
+  },
+  {
+   "num": 3,
+   "label": "3.",
+   "page": 1,
+   "pdf_page": 0,
+   "column": "R",
+   "bbox": [
+    423,
+    215.4,
+    790,
+    277.1
+   ]
+  },
+  {
+   "num": 4,
+   "label": "4.",
+   "page": 1,
+   "pdf_page": 0,
+   "column": "R",
+   "bbox": [
+    423,
+    649.5,
+    790,
+    702.6
+   ]
+  },
+  {
+   "num": 5,
+   "label": "5.",
+   "page": 2,
+   "pdf_page": 1,
+   "column": "L",
+   "bbox": [
+    62,
+    166.5,
+    417,
+    248.3
+   ]
+  },
+  {
+   "num": 6,
+   "label": "6.",
+   "page": 2,
+   "pdf_page": 1,
+   "column": "L",
+   "bbox": [
+    62,
+    623.2,
+    417,
+    699.0
+   ]
+  },
+  {
+   "num": 7,
+   "label": "7.",
+   "page": 2,
+   "pdf_page": 1,
+   "column": "R",
+   "bbox": [
+    423,
+    166.5,
+    790,
+    244.0
+   ]
+  },
+  {
+   "num": 8,
+   "label": "8.",
+   "page": 2,
+   "pdf_page": 1,
+   "column": "R",
+   "bbox": [
+    423,
+    622.9,
+    790,
+    732.9
+   ]
+  },
+  {
+   "num": 9,
+   "label": "9.",
+   "page": 3,
+   "pdf_page": 2,
+   "column": "L",
+   "bbox": [
+    62,
+    164,
+    417,
+    274.2
+   ]
+  },
+  {
+   "num": 10,
+   "label": "10.",
+   "page": 3,
+   "pdf_page": 2,
+   "column": "R",
+   "bbox": [
+    423,
+    164,
+    790,
+    303.0
+   ]
+  },
+  {
+   "num": 11,
+   "label": "11.",
+   "page": 4,
+   "pdf_page": 3,
+   "column": "L",
+   "bbox": [
+    62,
+    164,
+    417,
+    829.4
+   ]
+  },
+  {
+   "num": 12,
+   "label": "12.",
+   "page": 4,
+   "pdf_page": 3,
+   "column": "R",
+   "bbox": [
+    423,
+    164,
+    790,
+    440.6
+   ]
+  },
+  {
+   "num": 13,
+   "label": "13~14",
+   "page": 5,
+   "pdf_page": 4,
+   "column": "L",
+   "bbox": [
+    62,
+    168.8,
+    417,
+    603.3
+   ],
+   "num_end": 14
+  },
+  {
+   "num": 13,
+   "label": "13~14",
+   "page": 5,
+   "pdf_page": 4,
+   "column": "R",
+   "bbox": [
+    423,
+    166.5,
+    790,
+    249.8
+   ],
+   "num_end": 14,
+   "continued": true
+  },
+  {
+   "num": 15,
+   "label": "15.",
+   "page": 6,
+   "pdf_page": 5,
+   "column": "L",
+   "bbox": [
+    62,
+    164,
+    417,
+    336.2
+   ]
+  },
+  {
+   "num": 16,
+   "label": "16.",
+   "page": 6,
+   "pdf_page": 5,
+   "column": "R",
+   "bbox": [
+    423,
+    164,
+    790,
+    457.1
+   ]
+  },
+  {
+   "num": 17,
+   "label": "17.",
+   "page": 7,
+   "pdf_page": 6,
+   "column": "L",
+   "bbox": [
+    62,
+    164,
+    417,
+    379.4
+   ]
+  },
+  {
+   "num": 18,
+   "label": "18.",
+   "page": 7,
+   "pdf_page": 6,
+   "column": "R",
+   "bbox": [
+    423,
+    164,
+    790,
+    501.0
+   ]
+  },
+  {
+   "num": 19,
+   "label": "19.",
+   "page": 8,
+   "pdf_page": 7,
+   "column": "L",
+   "bbox": [
+    62,
+    164,
+    417,
+    673.1
+   ]
+  },
+  {
+   "num": 20,
+   "label": "20.",
+   "page": 8,
+   "pdf_page": 7,
+   "column": "R",
+   "bbox": [
+    423,
+    164,
+    790,
+    649.4
+   ]
+  },
+  {
+   "num": 21,
+   "label": "21.",
+   "page": 9,
+   "pdf_page": 8,
+   "column": "L",
+   "bbox": [
+    62,
+    164,
+    417,
+    500.3
+   ]
+  },
+  {
+   "num": 22,
+   "label": "22.",
+   "page": 9,
+   "pdf_page": 8,
+   "column": "R",
+   "bbox": [
+    423,
+    202.3,
+    790,
+    233.2
+   ]
+  },
+  {
+   "num": 23,
+   "label": "23.",
+   "page": 9,
+   "pdf_page": 8,
+   "column": "R",
+   "bbox": [
+    423,
+    590.4,
+    790,
+    772.5
+   ]
+  },
+  {
+   "num": 24,
+   "label": "24.",
+   "page": 10,
+   "pdf_page": 9,
+   "column": "L",
+   "bbox": [
+    62,
+    164,
+    417,
+    210.9
+   ]
+  },
+  {
+   "num": 25,
+   "label": "25.",
+   "page": 10,
+   "pdf_page": 9,
+   "column": "L",
+   "bbox": [
+    62,
+    584.3,
+    417,
+    719.2
+   ]
+  },
+  {
+   "num": 26,
+   "label": "26.",
+   "page": 10,
+   "pdf_page": 9,
+   "column": "R",
+   "bbox": [
+    423,
+    164,
+    790,
+    245.4
+   ]
+  },
+  {
+   "num": 27,
+   "label": "27.",
+   "page": 11,
+   "pdf_page": 10,
+   "column": "L",
+   "bbox": [
+    62,
+    164,
+    417,
+    246.2
+   ]
+  },
+  {
+   "num": 28,
+   "label": "28.",
+   "page": 11,
+   "pdf_page": 10,
+   "column": "R",
+   "bbox": [
+    423,
+    164,
+    790,
+    299.4
+   ]
+  },
+  {
+   "num": 29,
+   "label": "29.",
+   "page": 12,
+   "pdf_page": 11,
+   "column": "L",
+   "bbox": [
+    62,
+    164,
+    417,
+    498.2
+   ]
+  },
+  {
+   "num": 30,
+   "label": "30.",
+   "page": 12,
+   "pdf_page": 11,
+   "column": "R",
+   "bbox": [
+    423,
+    164,
+    790,
+    385.8
+   ]
+  }
+ ]
+}

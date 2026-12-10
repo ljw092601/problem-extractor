@@ -1,0 +1,518 @@
+{
+ "note": "여러 부분 layout 으로 따로 extract 한 뒤 쪽 순서로 합침, 일부 아랫끝은 fix_bottom 으로 직접 지정 (NOTES.md 참고)",
+ "parts": {
+  "concept": {
+   "source": "text",
+   "label_regex": "^(\\d{1,2})$",
+   "groups": false,
+   "drop_outliers": false,
+   "pages": [
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     8
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     11,
+     11
+    ],
+    [
+     12,
+     12
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     21,
+     21
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     23,
+     23
+    ],
+    [
+     25,
+     25
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     29,
+     29
+    ]
+   ],
+   "label_x_note": "번호는 이미지 뱃지 → manual_labels",
+   "body": [
+    60,
+    782
+   ],
+   "columns": [
+    {
+     "x": [
+      52,
+      552
+     ],
+     "label_x": [
+      0,
+      1
+     ]
+    }
+   ],
+   "manual_labels": [
+    {
+     "page": 5,
+     "col": 0,
+     "y": 658.8,
+     "num": 1
+    },
+    {
+     "page": 6,
+     "col": 0,
+     "y": 95.4,
+     "num": 2
+    },
+    {
+     "page": 6,
+     "col": 0,
+     "y": 535.1,
+     "num": 3
+    },
+    {
+     "page": 8,
+     "col": 0,
+     "y": 710.9,
+     "num": 1
+    },
+    {
+     "page": 10,
+     "col": 0,
+     "y": 96.4,
+     "num": 2
+    },
+    {
+     "page": 11,
+     "col": 0,
+     "y": 90.6,
+     "num": 3
+    },
+    {
+     "page": 12,
+     "col": 0,
+     "y": 437.2,
+     "num": 4
+    },
+    {
+     "page": 20,
+     "col": 0,
+     "y": 326.5,
+     "num": 1
+    },
+    {
+     "page": 21,
+     "col": 0,
+     "y": 104.5,
+     "num": 2
+    },
+    {
+     "page": 22,
+     "col": 0,
+     "y": 689.6,
+     "num": 3
+    },
+    {
+     "page": 23,
+     "col": 0,
+     "y": 462.9,
+     "num": 4
+    },
+    {
+     "page": 25,
+     "col": 0,
+     "y": 340.7,
+     "num": 5
+    },
+    {
+     "page": 26,
+     "col": 0,
+     "y": 90.6,
+     "num": 6
+    },
+    {
+     "page": 28,
+     "col": 0,
+     "y": 351.0,
+     "num": 1
+    },
+    {
+     "page": 29,
+     "col": 0,
+     "y": 94.9,
+     "num": 2
+    },
+    {
+     "page": 29,
+     "col": 0,
+     "y": 673.1,
+     "num": 3
+    }
+   ],
+   "top_pad": 3,
+   "bot_pad": 6,
+   "gap_stop": 40,
+   "ocr_dpi": [
+    150,
+    200
+   ]
+  },
+  "prep": {
+   "source": "text",
+   "label_regex": "^(\\d{1,2})$",
+   "groups": false,
+   "drop_outliers": false,
+   "pages": [
+    [
+     2,
+     2
+    ]
+   ],
+   "text_size": [
+    14.5,
+    15.5
+   ],
+   "body": [
+    330,
+    700
+   ],
+   "columns": [
+    {
+     "x": [
+      215,
+      562
+     ],
+     "label_x": [
+      220,
+      245
+     ]
+    }
+   ],
+   "top_pad": 6,
+   "bot_pad": 6,
+   "gap_stop": 30,
+   "ocr_dpi": [
+    150,
+    200
+   ]
+  },
+  "reviewA": {
+   "source": "text",
+   "label_regex": "^(\\d{1,2})$",
+   "groups": false,
+   "drop_outliers": false,
+   "pages": [
+    [
+     13,
+     13
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     31,
+     31
+    ],
+    [
+     39,
+     39
+    ]
+   ],
+   "text_size": [
+    15.5,
+    16.5
+   ],
+   "body": [
+    75,
+    792
+   ],
+   "columns": [
+    {
+     "x": [
+      50,
+      302
+     ],
+     "label_x": [
+      55,
+      70
+     ]
+    },
+    {
+     "x": [
+      318,
+      582
+     ],
+     "label_x": [
+      322,
+      337
+     ]
+    }
+   ],
+   "top_pad": 15,
+   "bot_pad": 12,
+   "gap_stop": 40,
+   "ocr_dpi": [
+    150,
+    200
+   ]
+  },
+  "reviewB": {
+   "source": "text",
+   "label_regex": "^(\\d{1,2})$",
+   "groups": false,
+   "drop_outliers": false,
+   "pages": [
+    [
+     33,
+     33
+    ]
+   ],
+   "text_size": [
+    15.5,
+    16.5
+   ],
+   "body": [
+    75,
+    792
+   ],
+   "columns": [
+    {
+     "x": [
+      48,
+      311
+     ],
+     "label_x": [
+      54,
+      68
+     ]
+    },
+    {
+     "x": [
+      316,
+      566
+     ],
+     "label_x": [
+      320,
+      334
+     ]
+    }
+   ],
+   "top_pad": 15,
+   "bot_pad": 12,
+   "gap_stop": 40,
+   "ocr_dpi": [
+    150,
+    200
+   ]
+  },
+  "reviewC": {
+   "source": "text",
+   "label_regex": "^(\\d{1,2})$",
+   "groups": false,
+   "drop_outliers": false,
+   "pages": [
+    [
+     34,
+     34
+    ]
+   ],
+   "text_size": [
+    15.5,
+    16.5
+   ],
+   "body": [
+    75,
+    792
+   ],
+   "columns": [
+    {
+     "x": [
+      34,
+      297
+     ],
+     "label_x": [
+      38,
+      52
+     ]
+    },
+    {
+     "x": [
+      301,
+      567
+     ],
+     "label_x": [
+      306,
+      320
+     ]
+    }
+   ],
+   "top_pad": 15,
+   "bot_pad": 12,
+   "gap_stop": 40,
+   "ocr_dpi": [
+    150,
+    200
+   ]
+  },
+  "reviewD": {
+   "source": "text",
+   "label_regex": "^(\\d{1,2})$",
+   "groups": false,
+   "drop_outliers": false,
+   "pages": [
+    [
+     35,
+     35
+    ]
+   ],
+   "text_size": [
+    15.5,
+    16.5
+   ],
+   "body": [
+    75,
+    792
+   ],
+   "columns": [
+    {
+     "x": [
+      28,
+      294
+     ],
+     "label_x": [
+      32,
+      46
+     ]
+    },
+    {
+     "x": [
+      299,
+      560
+     ],
+     "label_x": [
+      300,
+      312
+     ]
+    }
+   ],
+   "top_pad": 15,
+   "bot_pad": 12,
+   "gap_stop": 40,
+   "ocr_dpi": [
+    150,
+    200
+   ]
+  },
+  "reviewE": {
+   "source": "text",
+   "label_regex": "^(\\d{1,2})$",
+   "groups": false,
+   "drop_outliers": false,
+   "pages": [
+    [
+     40,
+     40
+    ]
+   ],
+   "text_size": [
+    15.5,
+    16.5
+   ],
+   "body": [
+    75,
+    792
+   ],
+   "columns": [
+    {
+     "x": [
+      22,
+      280
+     ],
+     "label_x": [
+      26,
+      40
+     ]
+    },
+    {
+     "x": [
+      285,
+      548
+     ],
+     "label_x": [
+      288,
+      300
+     ]
+    }
+   ],
+   "top_pad": 15,
+   "bot_pad": 12,
+   "gap_stop": 40,
+   "ocr_dpi": [
+    150,
+    200
+   ]
+  }
+ },
+ "fix_bottom": [
+  {
+   "page": 2,
+   "num": 3,
+   "y1": 652
+  },
+  {
+   "page": 10,
+   "num": 2,
+   "y1": 258
+  },
+  {
+   "page": 11,
+   "num": 3,
+   "y1": 288
+  },
+  {
+   "page": 12,
+   "num": 4,
+   "y1": 582
+  },
+  {
+   "page": 30,
+   "num": 2,
+   "y1": 740
+  }
+ ]
+}

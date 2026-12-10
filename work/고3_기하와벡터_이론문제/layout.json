@@ -1,0 +1,12 @@
+{
+  "source": "text",
+  "pages": [[1, 64]],
+  "label_regex": "^\\(\\s*예\\s*(\\d+)\\s*\\)",
+  "text_size": [9.5, 10.5],
+  "drop_outliers": false,
+  "body": [56, 784],
+  "columns": [{"x": [42, 556], "label_x": [46, 60]}],
+  "top_pad": 1,
+  "bot_pad": 6,
+  "gap_stop": 40
+}
